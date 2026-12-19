@@ -1,0 +1,9 @@
+## Interface: 16001, 11601
+## Title: PetTargetFrame
+## Notes: Small frame showing your pet's target, styled to match EllesmereUI
+## Author: tigertom00
+## Version: 1.0.0
+## OptionalDeps: EllesmereUI, EllesmereUIUnitFrames
+## SavedVariablesPerCharacter: PetTargetFrameDB
+
+PetTargetFrame.lua
